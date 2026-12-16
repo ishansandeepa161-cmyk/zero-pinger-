@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zero_black">#09090B</color>
+    <color name="zero_dark_card">#141418</color>
+    <color name="zero_red">#E11D48</color>
+    <color name="zero_red_bright">#FF1E42</color>
+    <color name="zero_white">#FFFFFF</color>
+    <color name="zero_gray">#A1A1AA</color>
+</resources>
